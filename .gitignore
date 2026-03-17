@@ -1,0 +1,15 @@
+# Compiled output
+out/
+*.class
+
+# IDE
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+*.launch
+
+# OS
+.DS_Store
+Thumbs.db
